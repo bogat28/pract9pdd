@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Тест ПДД</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Проверь, знаешь ли ты основные правила ПДД?</string>
+    <string name="app_subtitle">Тест на знание ПДД</string>
+
+    <!-- Main Menu -->
+    <string name="start_test">НАЧАТЬ</string>
+    <string name="about_author">Об авторе</string>
+    <string name="exit_app">Выход</string>
+
+    <!-- Quiz Questions -->
+    <string-array name="questions">
+        <item>Для поворота налево Вы должны уступить дорогу:</item>
+        <item>В каких случаях водитель не должен подавать сигнал указателями поворота?</item>
+        <item>Что означает мигание зеленого сигнала светофора?</item>
+        <item>Разрешается ли движение задним ходом на перекрестке?</item>
+    </string-array>
+
+    <string-array name="answers_q1">
+        <item>Только легковому автомобилю</item>
+        <item>Только грузовому автомобилю</item>
+        <item>Обоим транспортным средствам</item>
+        <item>Никому</item>
+    </string-array>
+
+    <!-- Results -->
+    <string name="congratulations">Поздравляем!</string>
+    <string name="results_text">Вы ответили правильно на %d из 4 вопросов</string>
+    <string name="try_again">Пройти заново</string>
+    <string name="back_to_menu">В главное меню</string>
+
+    <!-- About -->
+    <string name="about_title">Об авторе</string>
+    <string name="developer_name">Иванов Иван Иванович</string>
+    <string name="developer_email">example@university.edu</string>
+    <string name="university">Технический Университет</string>
+    <string name="course">Курс: 3, Группа: ПД-31</string>
+    <string name="back">Назад</string>
+
+    <!-- Dialog -->
+    <string name="exit_dialog_title">Выход из приложения</string>
+    <string name="exit_dialog_message">Вы уверены, что хотите выйти?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+</resources>
